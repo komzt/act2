@@ -4,8 +4,6 @@
 Ingeniería en Desarrollo de Software, Tercer Tetramestre
 Universidad Ciudadana de Nuevo León
 
-| | |
-|---|---|
 | **Asignatura** | Programación Orientada a Objetos |
 
 ---
